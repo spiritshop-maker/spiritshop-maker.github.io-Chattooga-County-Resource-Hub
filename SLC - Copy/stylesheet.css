@@ -1,0 +1,265 @@
+#webtitle {
+    text-align: center;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 70px;
+    color: rgb(136, 16, 16);
+}
+
+#introductionthingy {
+    font-family:'Times New Roman', Times, serif;
+    font-size:50px;
+    text-align:center;
+}
+
+#introductionthingytwo {
+    font-family:'Times New Roman', Times, serif;
+    font-size:45px;
+    text-align:center;
+}
+
+#introductionthingythree {
+    text-align:center;
+    font-family:'Times New Roman', Times, serif;
+    font-size:45px;
+}
+
+#theabout {
+    font-size:30px;
+    text-align:center;
+    margin-left:200px;
+    margin-right:200px;
+}
+
+.catagorysection {
+    display:flex;
+    justify-content: right;
+}
+
+.catagoryelement {
+    font-size:20px;
+    border:3px;
+    padding:25px;
+    border-style:solid;
+    border-top-style:hidden;
+    border-left-style:hidden;
+    border-bottom-style:hidden;    
+    border-color:black;
+}
+
+.catagorysectionresourcepage {
+    display:flex;
+    justify-content: left;
+
+}
+
+.resourcesectionelementresourcepage {
+    font-size:20px;
+    border:3px;
+    padding:5px;
+    border-style:solid;
+    border-left-style:hidden;
+    border-bottom-style:hidden;    
+    border-color:black;
+}
+
+#resourcestitle {
+    font-size:70px;
+    text-align:center;
+    font-family:'Times New Roman', Times, serif;
+}
+
+
+.resourcessection { 
+    display:flex; 
+    flex-wrap:wrap; 
+    margin-left:100px; 
+    margin-right:100px; 
+    border:10px; 
+    border-style:solid; 
+    border-color:black; 
+    max-height:none;
+    justify-content:flex-start; 
+    gap:none;
+}
+
+.resource {
+    border:5px;
+    border-style:solid;
+    border-color:black;
+    height:200px;
+    padding:0px;
+    margin:0px;
+    box-sizing:border-box;
+    flex:0 0 33.33%;
+    background-repeat:no-repeat;
+    background-position:center;
+    background-size:100% 100%;
+    backdrop-filter: blur(8px);
+}
+
+.resourceInfo {
+    backdrop-filter:blur(8px);
+    color:black;
+    outline-color:white;
+}
+
+.resource a {
+    color:black;
+    backdrop-filter: blur(8px);
+}
+
+#textfilter {
+    margin-left:1700px;
+    border:2px;
+    border-style:solid;
+    border-color:black;
+    transform:translatex(-88px) translatey(175px);
+}
+
+#boysAndGirlsClub {
+    background:linear-gradient(to bottom right, red, black );
+}
+
+#crc {
+    background:linear-gradient(to bottom right, red, black );
+}
+
+#flourish {
+    background:linear-gradient(to bottom right, red, black );
+}
+
+#cctransit {
+    background:linear-gradient(to bottom right, red, black );
+}
+
+#cfc {
+    background:linear-gradient(to bottom right, red, black );
+}
+
+#cchd {
+    background:linear-gradient(to bottom right, red, black );
+}
+
+#prccc {
+    background:linear-gradient(to bottom right, red, black );
+}
+
+
+#dfcs {
+    background:linear-gradient(to bottom right, red, black );
+}
+
+#library {
+    background:linear-gradient(to bottom right, red, black );
+}
+
+#connectCityChurch {
+    background:linear-gradient(to bottom right, red, black );
+}
+
+#menloBaptistChurch {
+    background:linear-gradient(to bottom right, red, black );
+}
+
+#southSummervilleBaptistChurch {
+    background:linear-gradient(to bottom right, red, black );
+}
+
+#featuredresource {
+    font-size:70px;
+    text-align:center;
+    font-family:'Times New Roman', Times, serif;
+}
+
+#featuredboysandgirlsclub {
+    font-size:45px;
+    margin-left:200px;
+    font-family:'Times New Roman', Times, serif;
+}
+
+#featuredboysandgirlsclubpic {
+    margin-left:200px;
+    width:475px;
+    padding-right:220px;
+    border:5px;
+    border-style:solid;
+    border-left-style:hidden;
+    border-bottom-style:hidden;
+    border-top-style:hidden;
+    border-color:black; 
+}
+
+#featuredboysandgirlsclubinfo {
+    margin-left:1100px;
+    margin-right:100px;
+    font-size:40px;
+    font-family:'Times New Roman', Times, serif;
+    transform:translatey(-380px);
+}
+
+#featuredlibrary {
+    font-size:45px;
+    margin-left:200px;
+    font-family:'Times New Roman', Times, serif;
+}
+
+#featuredlibrarypic {
+    margin-left:200px;
+    width:520px;
+    padding-right:200px;
+    border:5px;
+    border-style:solid;
+    border-left-style:hidden;
+    border-bottom-style:hidden;
+    border-top-style:hidden;
+    border-color:black; 
+}
+
+#featuredlibraryinfo {
+    margin-left:1100px;
+    margin-right:100px;
+    font-size:40px;
+    font-family:'Times New Roman', Times, serif;
+    transform:translatey(-390px);
+}
+
+#featuredconnectcitychurch {
+    font-size:45px;
+    margin-left:200px;
+    font-family:'Times New Roman', Times, serif;
+}
+
+#featuredconnectcitychurchpic {
+    margin-left:200px;
+    width:520px;
+    padding-right:200px;
+    border:5px;
+    border-style:solid;
+    border-left-style:hidden;
+    border-bottom-style:hidden;
+    border-top-style:hidden;
+    border-color:black; 
+}
+
+#featuredconnectcitychurchinfo {
+    margin-left:1100px;
+    margin-right:100px;
+    font-size:40px;
+    font-family:'Times New Roman', Times, serif;
+    transform:translatey(-475px);
+}
+
+#refrencepagetitle {
+    font-size:70px;
+    text-align:center;
+    font-family:'Times New Roman', Times, serif; 
+}
+
+#referencepageinfo {
+    text-align:center;
+    font-family:'Times New Roman', Times, serif;
+    font-size:30px;
+    margin-left:200px;
+    margin-right:200px;
+}
+
